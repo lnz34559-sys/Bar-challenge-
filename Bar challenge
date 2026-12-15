@@ -43,6 +43,17 @@ let d=["Mime un cocktail !","Raconte une anecdote drôle !","Invente un cocktail
 document.getElementById("challenge").textContent=d[Math.floor(Math.random()*d.length)];
 }
 </script>
-</body>
+</body> <div class="card">
+<h2>👑 Nos abonnements</h2>
+<h3>Découverte — Gratuit</h3>
+<p>Accès aux jeux de base</p>
+<h3>Bar — 19,90 €/mois</h3>
+<p>Quiz, cocktails et défis</p>
+<button onclick="alert('Disponible prochainement')">S'abonner</button>
+<h3>Premium — 39,90 €/mois</h3>
+<p>Jeux exclusifs et personnalisation</p>
+<button onclick="alert('Disponible prochainement')">S'abonner</button>
+</div>
+
 </html>
 
