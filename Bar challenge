@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAR CHALLENGE</title>
+<style>
+body{background:#111;color:white;font-family:Arial;text-align:center;padding:20px}
+h1{color:#e4c274}
+button{background:#e4c274;color:#111;padding:14px;border:0;border-radius:10px;margin:7px;font-size:16px}
+.card{background:#292929;padding:20px;border-radius:15px;margin:15px auto;max-width:500px}
+</style>
+</head>
+<body>
+<h1>🍸 BAR CHALLENGE</h1>
+<p>Le jeu qui met l'ambiance dans les bars !</p>
+<div class="card">
+<h2>🎯 Quiz du bar</h2>
+<p id="question">Quel est l'ingrédient principal du Mojito ?</p>
+<button onclick="answer(0)">Vodka</button>
+<button onclick="answer(1)">Rhum</button>
+<button onclick="answer(2)">Gin</button>
+<p id="result"></p>
+</div>
+<div class="card">
+<h2>🍹 Carte cocktails</h2>
+<p>Mojito : rhum, menthe, citron vert et sucre.</p>
+<p>Margarita : tequila, triple sec et citron vert.</p>
+<p>Virgin Sunrise : orange et grenadine.</p>
+</div>
+<div class="card">
+<h2>🔥 Défi entre amis</h2>
+<p id="challenge">Appuie pour tirer un défi !</p>
+<button onclick="draw()">Tirer un défi</button>
+</div>
+<script>
+function answer(n){
+document.getElementById("result").textContent=
+n===1?"Bravo ! Bonne réponse 🎉":"Essaie encore !";
+}
+function draw(){
+let d=["Mime un cocktail !","Raconte une anecdote drôle !","Invente un cocktail sans alcool !","Fais deviner une chanson !"];
+document.getElementById("challenge").textContent=d[Math.floor(Math.random()*d.length)];
+}
+</script>
+</body>
+</html>
